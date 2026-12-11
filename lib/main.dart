@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 void main() {
   runApp(const DigiHealthApp());
@@ -24,7 +23,6 @@ class DigiHealthApp extends StatelessWidget {
       theme: ThemeData(
         useMaterial3: true,
         colorSchemeSeed: const Color(0xFF0A6F80),
-        textTheme: GoogleFonts.plusJakartaSansTextTheme(),
       ),
       routerConfig: _router,
     );
